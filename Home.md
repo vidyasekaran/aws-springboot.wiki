@@ -6,12 +6,22 @@ https://mydevgeek.com/deploying-spring-boot-application-aws-using-ec2-rds/
 sudo mysql --password
 
 Depoly app to EC2 server  - provide local key name you generate from aws 
+I created the jar from project folder and scped to EC2 
+local project is - /home/vidguru/gitsrc/spring-boot-REST/spring-boot-part1
+JAR File local is - /home/vidguru/gitsrc/spring-boot-REST/spring-boot-part1.jar
 
-scp -r -i ~/Downloads/pizza-keys.pem ./pizza-luvrs-master ec2-user@34.214.26.198:/home/ec2-user/pizza-luvrs
+scp -i ~/Downloads/pizza-keys.pem ./spring-boot-part1.jar ec2-user@54.201.81.72:/home/ec2-user/spring-boot-part1.jar
+
+
+#scp -r -i ~/Downloads/pizza-keys.pem ./pizza-luvrs-master ec2-user@34.214.26.198:/home/ec2-user/pizza-luvrs
 
 worked...
 cd /home/vidguru/gitsrc/spring-boot-REST
 [vidguru@guru spring-boot-REST]$ scp -r -i ~/Downloads/pizza-keys.pem ./spring-boot-part1 ec2-user@54.201.81.72:/home/ec2-user/spring-boot-part1
+
+Install Oracle in EC2
+https://blog.knoldus.com/2017/02/08/installing-latest-oracle-jdk-on-linux-ec2-instance-centos/
+
 
 
 To Ssh into AWS EC2
