@@ -10,6 +10,13 @@ I created the jar from project folder and scped to EC2
 local project is - /home/vidguru/gitsrc/spring-boot-REST/spring-boot-part1
 JAR File local is - /home/vidguru/gitsrc/spring-boot-REST/spring-boot-part1.jar
 
+Once done ssh into EC2 by
+ssh -i "~/Downloads/pizza-keys.pem" ec2-user@54.201.81.72
+
+and run below command
+
+nohup java -jar spring-boot-1.0-SNAPSHOT.jar &
+
 scp -i ~/Downloads/pizza-keys.pem ./spring-boot-part1.jar ec2-user@54.201.81.72:/home/ec2-user/spring-boot-part1.jar
 
 
