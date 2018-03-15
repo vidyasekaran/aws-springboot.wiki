@@ -1,5 +1,11 @@
 Welcome to the aws-springboot wiki!
 
+Deploying a Spring Boot Application on AWS Using AWS Elastic Beanstalk
+https://aws.amazon.com/blogs/devops/deploying-a-spring-boot-application-on-aws-using-aws-elastic-beanstalk/
+
+Had to ./gradlew bootJar instead of ./gradlew bootRepackage to get jar file in 
+/home/vidguru/gitsrc/gs-accessing-data-rest/complete/build/libs/gs-accessing-data-rest-0.1.0.jar
+
 Deploying a Spring Boot Application on AWS using EC2 and RDS
 https://mydevgeek.com/deploying-spring-boot-application-aws-using-ec2-rds/
 
